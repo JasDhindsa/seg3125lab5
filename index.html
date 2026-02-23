@@ -9,29 +9,47 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" type="text/css" href="https://npmcdn.com/flatpickr/dist/themes/dark.css">
     <link href="styles/style.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-gold">
+        <div class="container-fluid">
+            <a class="navbar-brand text-gold fw-bold" href="#home">LUXE CUT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experts">Experts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#location">Location</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    <!-- A. Header / Business Identity -->
-    <header class="container text-center section-padding" id="home">
+    <header class="container container-narrow text-center section-padding" id="home">
         <img src="images/luxe_cut_logo.png" alt="Luxe Cut Logo" class="business-logo">
         <h1 class="display-3 fw-bold text-gold">LUXE CUT</h1>
         <p class="lead">Premium Grooming for the Modern Gentleman</p>
         <div class="mt-4">
             <p><strong>Address:</strong> 123 Grooming St, Ottawa, ON</p>
-            <p><strong>Hours:</strong> Mon-Sat: 9am - 8pm | Sun: 10am - 4pm</p>
+            <p><strong>Hours:</strong> Mon-Fri: 9am - 8pm | Weekends: Closed</p>
             <p><strong>Contact:</strong> (613) 555-0123</p>
         </div>
     </header>
 
     <main>
-        <!-- B. Services & Prices -->
         <section class="container section-padding" id="services">
-            <h2 class="text-center mb-5 text-gold">Our Services</h2>
+            <h2 class="text-center mb-5 text-gold"><i class="fa-solid fa-scissors me-2"></i>Our Services</h2>
             <div class="row g-4">
-                <div class="col-12">
+                <div class="col-md-4">
                     <div class="card card-luxe h-100">
                         <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600"
                             class="card-img-top service-img" alt="Classic Haircut">
@@ -42,7 +60,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-12">
+                <div class="col-md-4">
                     <div class="card card-luxe h-100">
                         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSszKXDuCdWbvMmwZR0X6M-N9oxH_eYQyxRSg&s"
                             class="card-img-top service-img" alt="Hot Towel Shave">
@@ -54,7 +72,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-12">
+                <div class="col-md-4">
                     <div class="card card-luxe h-100">
                         <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=600"
                             class="card-img-top service-img" alt="Beard Trim">
@@ -68,32 +86,33 @@
             </div>
         </section>
 
-        <!-- C. Experts / Staff -->
         <section class="container section-padding text-center" id="experts">
-            <h2 class="mb-5 text-gold">Meet Our Master Barbers</h2>
+            <h2 class="mb-5 text-gold"><i class="fa-solid fa-user-tie me-2"></i>Meet Our Master Barbers</h2>
             <div class="row g-4">
-                <div class="col-12">
+                <div class="col-md-6">
                     <div class="p-3">
                         <img src="https://i.pravatar.cc/150?u=jules" class="expert-img mb-3" alt="Jules">
                         <h4>Jules</h4>
                         <p class="text-muted">Creative Director & Fade Specialist</p>
+                        <button class="btn btn-sm btn-outline-warning mt-2" onclick="selectBarber('Jules')">Book with
+                            Jules</button>
                     </div>
                 </div>
-                <div class="col-12">
+                <div class="col-md-6">
                     <div class="p-3">
                         <img src="https://i.pravatar.cc/150?u=erwind" class="expert-img mb-3" alt="Erwind">
                         <h4>Erwind</h4>
                         <p class="text-muted">Master Shaver & Traditionalist</p>
+                        <button class="btn btn-sm btn-outline-warning mt-2" onclick="selectBarber('Erwind')">Book with
+                            Erwind</button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- D. Booking Form -->
-        <section class="container section-padding" id="booking">
+        <section class="container container-narrow section-padding" id="booking">
             <h2 class="text-center mb-5 text-gold">Manage Your Visit</h2>
 
-            <!-- Reschedule/Cancel Slider (Carousel) -->
             <div id="manageCarousel" class="carousel slide manage-slider" data-bs-ride="carousel">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
@@ -101,7 +120,8 @@
                             <i class="fa-solid fa-calendar-days fa-3x mb-3 text-gold"></i>
                             <h5 class="text-gold">Need to Reschedule?</h5>
                             <p>Change your appointment time with ease.</p>
-                            <button class="btn btn-outline-warning btn-sm">Reschedule Now</button>
+                            <button class="btn btn-outline-warning btn-sm"
+                                onclick="handleManage('reschedule')">Reschedule Now</button>
                         </div>
                     </div>
                     <div class="carousel-item">
@@ -109,7 +129,8 @@
                             <i class="fa-solid fa-calendar-xmark fa-3x mb-3 text-gold"></i>
                             <h5 class="text-gold">Need to Cancel?</h5>
                             <p>Can't make it? Let us know here.</p>
-                            <button class="btn btn-outline-danger btn-sm">Cancel Appointment</button>
+                            <button class="btn btn-outline-danger btn-sm" onclick="handleManage('cancel')">Cancel
+                                Appointment</button>
                         </div>
                     </div>
                 </div>
@@ -125,13 +146,15 @@
                 </button>
             </div>
 
-            <h2 class="text-center mb-5 text-gold">Book New Appointment</h2>
+            <h2 class="text-center mb-5 text-gold"><i class="fa-solid fa-calendar-check me-2"></i>Book New Appointment
+            </h2>
             <div class="card card-luxe">
                 <div class="card-body">
                     <form id="bookingForm">
                         <div class="mb-3">
                             <label for="serviceSelect" class="form-label">Select Service</label>
-                            <select class="form-select" id="serviceSelect" required>
+                            <select class="form-select" id="serviceSelect"
+                                title="Select the service you would like to receive" required>
                                 <option value="" selected disabled>Choose a service...</option>
                                 <option value="Classic Haircut" data-price="35.00">Classic Haircut - $35.00</option>
                                 <option value="Hot Towel Shave" data-price="45.00">Hot Towel Shave - $45.00</option>
@@ -140,12 +163,30 @@
                             </select>
                         </div>
                         <div class="mb-3">
-                            <label for="dateInput" class="form-label">Date</label>
-                            <input type="date" class="form-control" id="dateInput" required>
+                            <label for="proSelect" class="form-label">Select Barber</label>
+                            <select class="form-select" id="proSelect" title="Choose your preferred barber" required>
+                                <option value="" selected disabled>Choose a barber...</option>
+                                <option value="Jules">Jules (Fade Specialist)</option>
+                                <option value="Erwind">Erwind (Traditionalist)</option>
+                            </select>
+                            <div class="form-text text-muted">Jules is off Mondays, Erwind is off Tuesdays. Shop closed
+                                Sundays.</div>
                         </div>
                         <div class="mb-3">
-                            <label for="timeInput" class="form-label">Time</label>
-                            <input type="time" class="form-control" id="timeInput" required>
+                            <label for="dateInput" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="dateInput"
+                                title="Appointments available Mon-Sat" required>
+                            <div id="dateFeedback" class="invalid-feedback">We are closed on Sundays or the selected
+                                barber is unavailable.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="timeInput" class="form-label">Time Slot</label>
+                            <select class="form-select" id="timeInput"
+                                title="Available slots depend on the selected barber" required>
+                                <option value="" selected disabled>Select barber first...</option>
+                            </select>
+                            <div id="timeFeedback" class="form-text text-muted">Jules: 9AM - 3PM | Erwind: 1PM - 8PM
+                            </div>
                         </div>
                         <div class="mb-3">
                             <label for="nameInput" class="form-label">Full Name</label>
@@ -159,7 +200,35 @@
                         <div class="mb-3">
                             <label for="phoneInput" class="form-label">Phone Number</label>
                             <input type="tel" class="form-control" id="phoneInput" placeholder="(613) 000-0000"
-                                required>
+                                pattern="\(\d{3}\) \d{3}-\d{4}" title="Format: (613) 000-0000" inputmode="numeric"
+                                maxlength="14" required>
+                            <div class="form-text text-muted">Format: (613) 000-0000</div>
+                        </div>
+
+                        <div class="mt-4 pt-4 border-top border-secondary">
+                            <h5 class="text-gold mb-3"><i class="fa-solid fa-credit-card me-2"></i>Payment Details</h5>
+                            <div class="mb-3">
+                                <label for="cardName" class="form-label">Name on Card</label>
+                                <input type="text" class="form-control" id="cardName" placeholder="JOHN DOE" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="cardNumber" class="form-label">Credit Card Number</label>
+                                <input type="text" class="form-control" id="cardNumber"
+                                    placeholder="0000 0000 0000 0000" pattern="\d{4} \d{4} \d{4} \d{4}"
+                                    title="16 digits separated by spaces" inputmode="numeric" maxlength="19" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-6 mb-3">
+                                    <label for="cardExpiry" class="form-label">Expiry (MM/YY)</label>
+                                    <input type="text" class="form-control" id="cardExpiry" placeholder="MM/YY"
+                                        pattern="\d{2}/\d{2}" title="Format: MM/YY" inputmode="numeric" required>
+                                </div>
+                                <div class="col-6 mb-3">
+                                    <label for="cardCVV" class="form-label">CVV</label>
+                                    <input type="password" class="form-control" id="cardCVV" placeholder="***"
+                                        pattern="\d{3}" title="3 digits on back of card" inputmode="numeric" required>
+                                </div>
+                            </div>
                         </div>
 
                         <div id="bookingSummary" class="booking-summary mb-3">
@@ -167,13 +236,13 @@
                             <p id="summaryText" class="mb-0"></p>
                         </div>
 
-                        <button type="submit" id="submitBtn" class="btn btn-luxe w-100 d-none">Book My Spot</button>
+                        <button type="submit" id="submitBtn" class="btn btn-luxe w-100 d-none pulse-animation">Book My
+                            Spot</button>
                     </form>
                 </div>
             </div>
         </section>
 
-        <!-- E. Confirmation Section -->
         <section class="container section-padding d-none" id="confirmation">
             <div class="alert alert-success card-luxe text-center" role="alert">
                 <h4 class="alert-heading text-gold">Appointment Confirmed!</h4>
@@ -185,6 +254,42 @@
                 <button class="btn btn-outline-light mt-4" onclick="location.reload()">Book Another</button>
             </div>
         </section>
+
+        <section class="container section-padding text-center" id="location">
+            <h2 class="mb-5 text-gold"><i class="fa-solid fa-map-marker-alt me-2"></i>Location & Hours</h2>
+            <div class="card card-luxe p-4">
+                <div class="row">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <h5 class="text-gold">Address</h5>
+                        <p>123 Grooming St, Ottawa, ON</p>
+                        <i class="fa-solid fa-phone me-2 text-gold"></i>(613) 555-0123
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="text-gold">Hours</h5>
+                        <p class="mb-1">Mon-Sat: 9am - 8pm</p>
+                        <p>Sun: 10am - 4pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-padding text-center" id="testimonials">
+            <h2 class="mb-5 text-gold"><i class="fa-solid fa-star me-2"></i>Customer Reviews</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card card-luxe p-3">
+                        <p class="fst-italic text-muted">"Best fade in the city. Jules is a magician!"</p>
+                        <h6 class="text-gold mb-0">- Marc R.</h6>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card card-luxe p-3">
+                        <p class="fst-italic text-muted">"Classic vibe and great service. Erwind knows his stuff."</p>
+                        <h6 class="text-gold mb-0">- David L.</h6>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="text-center p-4 text-muted border-top border-secondary mt-5">
@@ -194,32 +299,168 @@
             <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
             <a href="#" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
         </div>
-        <p>&copy; 2026 Luxe Cut Barbershop. All rights reserved.</p>
+        <p>&copy; 2026 Luxe Cut Barbershop. Team 18.</p>
     </footer>
 
-    <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
 
     <script>
         const bookingForm = document.getElementById('bookingForm');
         const serviceSelect = document.getElementById('serviceSelect');
+        const proSelect = document.getElementById('proSelect');
         const dateInput = document.getElementById('dateInput');
         const timeInput = document.getElementById('timeInput');
         const nameInput = document.getElementById('nameInput');
         const emailInput = document.getElementById('emailInput');
         const phoneInput = document.getElementById('phoneInput');
+        const dateFeedback = document.getElementById('dateFeedback');
+        const cardName = document.getElementById('cardName');
+        const cardNumber = document.getElementById('cardNumber');
+        const cardExpiry = document.getElementById('cardExpiry');
+        const cardCVV = document.getElementById('cardCVV');
         const summary = document.getElementById('bookingSummary');
         const summaryText = document.getElementById('summaryText');
         const submitBtn = document.getElementById('submitBtn');
         const confirmation = document.getElementById('confirmation');
         const bookingSection = document.getElementById('booking');
 
-        function updateSummary() {
-            const allFilled = serviceSelect.value && dateInput.value && timeInput.value && nameInput.value && emailInput.value && phoneInput.value;
+        // Initialize Flatpickr for physical date disabling (Lab Requirement: Disables weekends)
+        let fp = flatpickr(dateInput, {
+            minDate: "today",
+            dateFormat: "Y-m-d",
+            disable: [
+                function (date) {
+                    // disable weekends (0 = Sunday, 6 = Saturday)
+                    return (date.getDay() === 0 || date.getDay() === 6);
+                }
+            ],
+            onChange: function (selectedDates, dateStr, instance) {
+                updateSummary();
+            }
+        });
 
-            if (allFilled) {
+        // Generate Barber-specific time slots (Lab Requirement: Logic related to barbers)
+        function updateTimeSlots() {
+            const barber = proSelect.value;
+            timeInput.innerHTML = '<option value="" selected disabled>Choose a time...</option>';
+
+            if (!barber) {
+                timeInput.innerHTML = '<option value="" selected disabled>Select barber first...</option>';
+                return;
+            }
+
+            let start, end;
+            if (barber === 'Jules') {
+                start = 9; // 9 AM
+                end = 15; // 3 PM
+            } else {
+                start = 13; // 1 PM
+                end = 20; // 8 PM
+            }
+
+            for (let hour = start; hour < end; hour++) {
+                const timeStr = hour > 12 ? `${hour - 12}:00 PM` : `${hour}:00 AM`;
+                const option = document.createElement('option');
+                option.value = timeStr;
+                option.textContent = timeStr;
+                timeInput.appendChild(option);
+            }
+            updateSummary();
+        }
+
+        // Selection while browsing (Lab Feedback: select barber from profile)
+        function selectBarber(barberName) {
+            proSelect.value = barberName;
+            updateTimeSlots(); // Update times immediately
+            checkAvailability();
+            updateSummary();
+            bookingSection.scrollIntoView({ behavior: 'smooth' });
+
+            // Highlight the selection visual feedback
+            proSelect.classList.add('pulse-animation');
+            setTimeout(() => proSelect.classList.remove('pulse-animation'), 2000);
+        }
+
+        // Manage Appointment Buttons (Lab Feedback: active buttons)
+        function handleManage(action) {
+            const message = action === 'reschedule'
+                ? "To reschedule, please enter your new details above. If you've already booked, please call us at (613) 555-0123."
+                : "To cancel an existing appointment, please call us directly at (613) 555-0123 so we can assist you immediately.";
+            alert(message);
+            document.getElementById('location').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Enforce numeric only inputs (and relevant formatting characters)
+        phoneInput.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9()\-\s]/g, '');
+        });
+
+        cardNumber.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9\s]/g, '');
+            if (e.target.value.length > 19) e.target.value = e.target.value.slice(0, 19);
+        });
+
+        cardExpiry.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9/]/g, '');
+            if (e.target.value.length === 2 && !e.target.value.includes('/') && e.inputType !== 'deleteContentBackward') {
+                e.target.value += '/';
+            }
+            if (e.target.value.length > 5) e.target.value = e.target.value.slice(0, 5);
+        });
+
+        cardCVV.addEventListener('input', (e) => {
+            e.target.value = e.target.value.replace(/[^0-9]/g, '');
+            if (e.target.value.length > 3) e.target.value = e.target.value.slice(0, 3);
+        });
+
+        // Professional Availability logic
+        function checkAvailability() {
+            if (!dateInput.value) return true;
+
+            const date = new Date(dateInput.value + 'T00:00:00');
+            const day = date.getDay();
+            const barber = proSelect.value;
+
+            // Re-configure flatpickr based on barber specific off-days
+            let disabledDays = [0, 6]; // Sundays and Saturdays
+            if (barber === 'Jules') disabledDays.push(1); // Jules off Monday
+            if (barber === 'Erwind') disabledDays.push(2); // Erwind off Tuesday
+
+            fp.set("disable", [
+                function (date) {
+                    return disabledDays.includes(date.getDay());
+                }
+            ]);
+
+            updateTimeSlots(); // Re-populate times if barber changed
+
+            let errorMessage = "";
+            if (day === 0 || day === 6) {
+                errorMessage = "The shop is closed on weekends.";
+            } else if (barber === 'Jules' && day === 1) {
+                errorMessage = "Jules is off on Mondays.";
+            } else if (barber === 'Erwind' && day === 2) {
+                errorMessage = "Erwind is off on Tuesdays.";
+            }
+
+            if (errorMessage) {
+                dateFeedback.textContent = errorMessage;
+                dateInput.classList.add('is-invalid');
+                return false;
+            } else {
+                dateInput.classList.remove('is-invalid');
+                return true;
+            }
+        }
+
+        function updateSummary() {
+            const available = checkAvailability();
+            const allFilled = serviceSelect.value && proSelect.value && dateInput.value && timeInput.value && nameInput.value && emailInput.value && phoneInput.value && cardName.value && cardNumber.value && cardExpiry.value && cardCVV.value;
+
+            if (allFilled && available) {
                 summary.style.display = 'block';
-                summaryText.innerHTML = `<strong>${serviceSelect.value}</strong> for ${nameInput.value}<br>${dateInput.value} at ${timeInput.value}`;
+                summaryText.innerHTML = `<strong>${serviceSelect.value}</strong> with <strong>${proSelect.value}</strong><br>for ${nameInput.value}<br>${dateInput.value} at ${timeInput.value}`;
                 submitBtn.classList.remove('d-none');
             } else {
                 summary.style.display = 'none';
@@ -227,13 +468,18 @@
             }
         }
 
-        [serviceSelect, dateInput, timeInput, nameInput, emailInput, phoneInput].forEach(el => {
+        [serviceSelect, proSelect, dateInput, timeInput, nameInput, emailInput, phoneInput, cardName, cardNumber, cardExpiry, cardCVV].forEach(el => {
             el.addEventListener('change', updateSummary);
             el.addEventListener('input', updateSummary);
         });
 
+        proSelect.addEventListener('change', updateTimeSlots);
+
         bookingForm.addEventListener('submit', (e) => {
             e.preventDefault();
+
+            if (!checkAvailability()) return;
+
             document.getElementById('confEmail').textContent = emailInput.value;
             document.getElementById('confDate').textContent = dateInput.value;
             document.getElementById('confTime').textContent = timeInput.value;

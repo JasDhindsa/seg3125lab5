@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
   --luxe-gold: #D4AF37;
   --luxe-black: #1A1A1A;
@@ -28,6 +32,25 @@ body {
 .btn-luxe:hover {
   background-color: #bfa030;
   transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.pulse-animation {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.02);
+  }
+
+  100% {
+    transform: scale(1);
+  }
 }
 
 .card-luxe {
@@ -49,6 +72,10 @@ body {
 
 .bg-gold {
   background-color: var(--luxe-gold) !important;
+}
+
+.border-gold {
+  border-color: var(--luxe-gold) !important;
 }
 
 /* Fix visibility for muted text on dark background */
@@ -78,6 +105,8 @@ body {
   border-color: var(--luxe-gold);
   color: var(--luxe-white);
   box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+  transform: scale(1.01);
+  transition: transform 0.2s ease;
 }
 
 .form-control::placeholder {
@@ -91,9 +120,16 @@ input[type="time"]::-webkit-calendar-picker-indicator {
   cursor: pointer;
 }
 
-/* Vertical layout focus */
+/* Standard layout width */
 .container {
+  max-width: 1000px;
+}
+
+/* Focused narrow layout for booking and header */
+.container-narrow {
   max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .service-img {
