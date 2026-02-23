@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Luxe Cut Barbershop - Premium Grooming</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="styles/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+    <!-- A. Header / Business Identity -->
+    <header class="container text-center section-padding" id="home">
+        <img src="images/luxe_cut_logo.png" alt="Luxe Cut Logo" class="business-logo">
+        <h1 class="display-3 fw-bold text-gold">LUXE CUT</h1>
+        <p class="lead">Premium Grooming for the Modern Gentleman</p>
+        <div class="mt-4">
+            <p><strong>Address:</strong> 123 Grooming St, Ottawa, ON</p>
+            <p><strong>Hours:</strong> Mon-Sat: 9am - 8pm | Sun: 10am - 4pm</p>
+            <p><strong>Contact:</strong> (613) 555-0123</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- B. Services & Prices -->
+        <section class="container section-padding" id="services">
+            <h2 class="text-center mb-5 text-gold">Our Services</h2>
+            <div class="row g-4">
+                <div class="col-12">
+                    <div class="card card-luxe h-100">
+                        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600"
+                            class="card-img-top service-img" alt="Classic Haircut">
+                        <div class="card-body">
+                            <h5 class="card-title">Classic Haircut</h5>
+                            <p class="card-text">A precision cut tailored to your head shape and hair type.</p>
+                            <span class="badge bg-gold text-dark fw-bold">$35.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="card card-luxe h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSszKXDuCdWbvMmwZR0X6M-N9oxH_eYQyxRSg&s"
+                            class="card-img-top service-img" alt="Hot Towel Shave">
+                        <div class="card-body">
+                            <h5 class="card-title">Hot Towel Shave</h5>
+                            <p class="card-text">Traditional straight razor shave with essential oils and hot towels.
+                            </p>
+                            <span class="badge bg-gold text-dark fw-bold">$45.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="card card-luxe h-100">
+                        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=600"
+                            class="card-img-top service-img" alt="Beard Trim">
+                        <div class="card-body">
+                            <h5 class="card-title">Beard Trim & Sculpt</h5>
+                            <p class="card-text">Shape and define your beard to perfection.</p>
+                            <span class="badge bg-gold text-dark fw-bold">$25.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- C. Experts / Staff -->
+        <section class="container section-padding text-center" id="experts">
+            <h2 class="mb-5 text-gold">Meet Our Master Barbers</h2>
+            <div class="row g-4">
+                <div class="col-12">
+                    <div class="p-3">
+                        <img src="https://i.pravatar.cc/150?u=jules" class="expert-img mb-3" alt="Jules">
+                        <h4>Jules</h4>
+                        <p class="text-muted">Creative Director & Fade Specialist</p>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="p-3">
+                        <img src="https://i.pravatar.cc/150?u=erwind" class="expert-img mb-3" alt="Erwind">
+                        <h4>Erwind</h4>
+                        <p class="text-muted">Master Shaver & Traditionalist</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- D. Booking Form -->
+        <section class="container section-padding" id="booking">
+            <h2 class="text-center mb-5 text-gold">Manage Your Visit</h2>
+
+            <!-- Reschedule/Cancel Slider (Carousel) -->
+            <div id="manageCarousel" class="carousel slide manage-slider" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-flex flex-column align-items-center">
+                            <i class="fa-solid fa-calendar-days fa-3x mb-3 text-gold"></i>
+                            <h5 class="text-gold">Need to Reschedule?</h5>
+                            <p>Change your appointment time with ease.</p>
+                            <button class="btn btn-outline-warning btn-sm">Reschedule Now</button>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex flex-column align-items-center">
+                            <i class="fa-solid fa-calendar-xmark fa-3x mb-3 text-gold"></i>
+                            <h5 class="text-gold">Need to Cancel?</h5>
+                            <p>Can't make it? Let us know here.</p>
+                            <button class="btn btn-outline-danger btn-sm">Cancel Appointment</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#manageCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#manageCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <h2 class="text-center mb-5 text-gold">Book New Appointment</h2>
+            <div class="card card-luxe">
+                <div class="card-body">
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label for="serviceSelect" class="form-label">Select Service</label>
+                            <select class="form-select" id="serviceSelect" required>
+                                <option value="" selected disabled>Choose a service...</option>
+                                <option value="Classic Haircut" data-price="35.00">Classic Haircut - $35.00</option>
+                                <option value="Hot Towel Shave" data-price="45.00">Hot Towel Shave - $45.00</option>
+                                <option value="Beard Trim & Sculpt" data-price="25.00">Beard Trim & Sculpt - $25.00
+                                </option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="dateInput" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="dateInput" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="timeInput" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="timeInput" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="nameInput" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="nameInput" placeholder="John Doe" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="name@example.com"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phoneInput" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phoneInput" placeholder="(613) 000-0000"
+                                required>
+                        </div>
+
+                        <div id="bookingSummary" class="booking-summary mb-3">
+                            <h6 class="text-gold fw-bold">Appointment Summary</h6>
+                            <p id="summaryText" class="mb-0"></p>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn btn-luxe w-100 d-none">Book My Spot</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- E. Confirmation Section -->
+        <section class="container section-padding d-none" id="confirmation">
+            <div class="alert alert-success card-luxe text-center" role="alert">
+                <h4 class="alert-heading text-gold">Appointment Confirmed!</h4>
+                <p>Thank you for choosing Luxe Cut. We've sent a confirmation email to <span id="confEmail"
+                        class="fw-bold"></span>.</p>
+                <hr>
+                <p class="mb-0">See you on <span id="confDate" class="fw-bold"></span> at <span id="confTime"
+                        class="fw-bold"></span>.</p>
+                <button class="btn btn-outline-light mt-4" onclick="location.reload()">Book Another</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-4 text-muted border-top border-secondary mt-5">
+        <div class="social-buttons mb-3">
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p>&copy; 2026 Luxe Cut Barbershop. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const bookingForm = document.getElementById('bookingForm');
+        const serviceSelect = document.getElementById('serviceSelect');
+        const dateInput = document.getElementById('dateInput');
+        const timeInput = document.getElementById('timeInput');
+        const nameInput = document.getElementById('nameInput');
+        const emailInput = document.getElementById('emailInput');
+        const phoneInput = document.getElementById('phoneInput');
+        const summary = document.getElementById('bookingSummary');
+        const summaryText = document.getElementById('summaryText');
+        const submitBtn = document.getElementById('submitBtn');
+        const confirmation = document.getElementById('confirmation');
+        const bookingSection = document.getElementById('booking');
+
+        function updateSummary() {
+            const allFilled = serviceSelect.value && dateInput.value && timeInput.value && nameInput.value && emailInput.value && phoneInput.value;
+
+            if (allFilled) {
+                summary.style.display = 'block';
+                summaryText.innerHTML = `<strong>${serviceSelect.value}</strong> for ${nameInput.value}<br>${dateInput.value} at ${timeInput.value}`;
+                submitBtn.classList.remove('d-none');
+            } else {
+                summary.style.display = 'none';
+                submitBtn.classList.add('d-none');
+            }
+        }
+
+        [serviceSelect, dateInput, timeInput, nameInput, emailInput, phoneInput].forEach(el => {
+            el.addEventListener('change', updateSummary);
+            el.addEventListener('input', updateSummary);
+        });
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('confEmail').textContent = emailInput.value;
+            document.getElementById('confDate').textContent = dateInput.value;
+            document.getElementById('confTime').textContent = timeInput.value;
+
+            bookingSection.classList.add('d-none');
+            confirmation.classList.remove('d-none');
+            confirmation.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
